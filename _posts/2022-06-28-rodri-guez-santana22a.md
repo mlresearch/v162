@@ -33,7 +33,7 @@ bibtex_author: Rodr\'{\i}guez-Santana, Simon and Zaldivar, Bryan and Hernandez-L
   Daniel
 author:
 - given: Simon
-  family: Rodrı́guez-Santana
+  family: Rodríguez-Santana
 - given: Bryan
   family: Zaldivar
 - given: Daniel

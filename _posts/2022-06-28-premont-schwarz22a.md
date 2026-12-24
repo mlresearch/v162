@@ -37,7 +37,7 @@ author:
 - given: Isabeau
   family: Prémont-Schwarz
 - given: Jaroslav
-  family: Vı́tků
+  family: Vítků
 - given: Jan
   family: Feyereisl
 date: 2022-06-28

@@ -42,8 +42,8 @@ author:
   family: Chernozhukov
 - given: Whitney
   family: Newey
-- given: Vı́ctor M
-  family: Quintas-Martı́nez
+- given: Víctor M
+  family: Quintas-Martínez
 - given: Vasilis
   family: Syrgkanis
 date: 2022-06-28
