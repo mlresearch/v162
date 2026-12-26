@@ -8,7 +8,7 @@ abstract: Measures of similarity (or dissimilarity) are a key ingredient to many
   it relevant for theoretical study and practical use. By representing each datum
   as a function, DID is defined as the solution to an optimization problem in a Reproducing
   Kernel Hilbert Space and can be expressed in closed-form. In practice, it can be
-  efficiently approximated via Nystr{ö}m sampling. Empirical experiments support the
+  efficiently approximated via Nyström sampling. Empirical experiments support the
   merits of DID.
 layout: inproceedings
 series: Proceedings of Machine Learning Research
